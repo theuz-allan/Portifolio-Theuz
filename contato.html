@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com Matheus Allan.">
+  <title>Contato | Matheus Allan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-scene" aria-hidden="true"><div class="orb"></div><div class="deco laptop"></div><div class="deco code"></div><span class="glyph g1">&lt;/&gt;</span><span class="glyph g2">{ }</span><span class="glyph g3">SQL</span><span class="glyph g4">git</span></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span> Matheus Allan</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+      <label for="menu-toggle" class="burger"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="tecnologias.html">Tecnologias</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="formacao.html">Formação</a>
+        <a class="nav-cta active" href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="section-head fade-up">
+          <p class="eyebrow">// contato</p>
+          <h1 class="page-title">Vamos conversar</h1>
+          <p class="lead" style="margin-top:12px">Escolha um canal ou envie uma mensagem pelo formulário.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="grid fade-up">
+            <a class="glass contact-card" href="https://github.com/theuz-allan" target="_blank" rel="noopener"><span class="ico"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt=""></span><div><h3>GitHub</h3><p>github.com/theuz-allan</p></div></a>
+            <a class="glass contact-card" href="https://www.linkedin.com/in/matheusallan" target="_blank" rel="noopener"><span class="ico"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt=""></span><div><h3>LinkedIn</h3><p>linkedin.com/in/matheusallan</p></div></a>
+            <a class="glass contact-card" href="mailto:flips1026@gmail.com"><span class="ico"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt=""></span><div><h3>E-mail</h3><p>flips1026@gmail.com</p></div></a>
+            <a class="glass contact-card" href="https://www.instagram.com/theuz.allan/" target="_blank" rel="noopener"><span class="ico insta"><img src="assets/img/instagram-icon.png" alt=""></span><div><h3>Instagram</h3><p>@theuz.allan</p></div></a>
+            <div class="glass contact-card"><span class="ico discord"><img src="assets/img/discord-icon.png" alt=""></span><div><h3>Discord</h3><p>theus7416</p></div></div>
+          </div>
+
+          <div class="glass fade-up d1" id="formulario">
+            <h3>Enviar mensagem</h3>
+
+            <!-- Mensagens de retorno do PHP (aparecem sem JavaScript) -->
+            <div id="enviado" class="alert ok" role="status">Mensagem enviada com sucesso! Obrigado pelo contato.</div>
+            <div id="erro" class="alert erro" role="alert">Não foi possível enviar. Confira os campos e tente novamente.</div>
+            <div id="limite" class="alert erro" role="alert">Você enviou várias mensagens em pouco tempo. Aguarde alguns minutos e tente novamente.</div>
+
+            <form action="php/salvar_mensagem.php" method="post">
+              <label class="field">Nome<input type="text" name="nome" required maxlength="100" placeholder="Seu nome"></label>
+              <label class="field">E-mail<input type="email" name="email" required maxlength="150" placeholder="voce@exemplo.com"></label>
+              <label class="field">Assunto<input type="text" name="assunto" maxlength="150" placeholder="Assunto"></label>
+              <label class="field">Mensagem<textarea name="mensagem" required maxlength="3000" placeholder="Escreva sua mensagem"></textarea></label>
+
+              <!-- Campo isca anti-robô: deixe como está -->
+              <div class="hp" aria-hidden="true"><label>Não preencha<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+              <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+              <p class="note">Seus dados serão usados apenas para responder à sua mensagem.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&copy; 2026 Matheus Allan. Todos os direitos reservados.</span>
+      <div class="footer-links">
+        <a class="ico" href="https://github.com/theuz-allan" target="_blank" rel="noopener" aria-label="GitHub"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt=""></a>
+        <a class="ico" href="https://www.linkedin.com/in/matheusallan" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt=""></a>
+        <a class="ico insta" href="https://www.instagram.com/theuz.allan/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/img/instagram-icon.png" alt=""></a>
+        <a class="ico" href="mailto:flips1026@gmail.com" aria-label="E-mail"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt=""></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

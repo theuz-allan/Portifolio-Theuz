@@ -1,0 +1,2 @@
+# Bloqueia o acesso direto pelo navegador aos arquivos SQL
+Require all denied

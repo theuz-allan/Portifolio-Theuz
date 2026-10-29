@@ -1,0 +1,8 @@
+# Segredos: nunca enviar ao GitHub
+php/config.local.php
+portfolio-config.php
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/

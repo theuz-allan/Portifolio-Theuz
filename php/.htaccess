@@ -1,0 +1,4 @@
+# Bloqueia o acesso direto (pelo navegador) aos arquivos de configuração
+<FilesMatch "^config.*\.php$">
+    Require all denied
+</FilesMatch>
